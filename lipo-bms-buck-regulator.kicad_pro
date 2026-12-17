@@ -594,7 +594,7 @@
       "netlist": "",
       "plot": "exports/v1/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "lipo-bms-buck-regulator.glb",
       "vrml": ""
     },
     "page_layout_descr_file": ""

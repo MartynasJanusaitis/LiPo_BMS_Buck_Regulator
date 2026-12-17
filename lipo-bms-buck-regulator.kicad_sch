@@ -5,7 +5,7 @@
 	(uuid "f1de2f8f-604d-4de9-9b03-d2cb2221b37b")
 	(paper "A4")
 	(title_block
-		(title "LiPo Battery All-in-one Charger-Regulator")
+		(title "LiPo BMS w/ Buck Regulator")
 		(date "2026-11-15")
 		(rev "1")
 		(company "Martynas Janušaitis")
