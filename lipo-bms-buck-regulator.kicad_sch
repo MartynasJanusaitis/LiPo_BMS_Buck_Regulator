@@ -6000,7 +6000,7 @@
 			(uuid "fb13f462-94d0-43bd-aed2-bac0890c7de9")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#FLG01")
 					(unit 1)
@@ -6079,7 +6079,7 @@
 			(uuid "d27bc2e8-a1b3-456f-a940-367e96a173a1")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#FLG04")
 					(unit 1)
@@ -6157,7 +6157,7 @@
 			(uuid "99ac81a8-0101-491d-a3f8-250bc1ee4ba2")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR019")
 					(unit 1)
@@ -6243,7 +6243,7 @@
 			(uuid "c336004d-d180-4ad8-b8ae-12f65d2af8f5")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "Q2")
 					(unit 1)
@@ -6325,7 +6325,7 @@
 			(uuid "9ab2e847-67fd-4cb4-894f-6e7b23f95d18")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "R4")
 					(unit 1)
@@ -6403,7 +6403,7 @@
 			(uuid "dfecd3d9-ee7c-4547-b176-fca2e1249baa")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR07")
 					(unit 1)
@@ -6485,7 +6485,7 @@
 			(uuid "8ce686a9-7f03-4f4a-bcdf-961c0bbc8d93")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "C4")
 					(unit 1)
@@ -6564,7 +6564,7 @@
 			(uuid "a55f848e-74e1-47f1-a042-bcfa0d2b22f6")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR016")
 					(unit 1)
@@ -6641,7 +6641,7 @@
 			(uuid "20521043-457a-4633-86dc-4eabf14eee99")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#FLG03")
 					(unit 1)
@@ -6834,7 +6834,7 @@
 			(uuid "85349d72-2aaf-469d-8be6-ea1a1eb8e0d1")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "J1")
 					(unit 1)
@@ -6917,7 +6917,7 @@
 			(uuid "5bc487d6-f13d-4fd1-986e-3eddb1614866")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "D1")
 					(unit 1)
@@ -6998,7 +6998,7 @@
 			(uuid "4fdd8b5e-897c-4d98-a99f-9821c4418301")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "C3")
 					(unit 1)
@@ -7076,7 +7076,7 @@
 			(uuid "187d4e0b-e474-4862-8ae6-d2b4c7b08754")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR030")
 					(unit 1)
@@ -7158,7 +7158,7 @@
 			(uuid "3fec34c9-fa91-4fb5-8f27-f1cb97ee40a3")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "R3")
 					(unit 1)
@@ -7237,7 +7237,7 @@
 			(uuid "7ef3befa-9fa8-46f3-b278-b0d3dc29a730")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR026")
 					(unit 1)
@@ -7315,7 +7315,7 @@
 			(uuid "dc891249-e26b-461e-b2b7-74311341a75c")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR08")
 					(unit 1)
@@ -7496,7 +7496,7 @@
 			(uuid "c4f097b2-2c57-48b0-a529-9484c7f90c1f")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "Q1")
 					(unit 1)
@@ -7575,7 +7575,7 @@
 			(uuid "b31f1dec-dd6b-4792-bd7a-08a966e26159")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR021")
 					(unit 1)
@@ -7654,7 +7654,7 @@
 			(uuid "07c01ec8-78f1-4b3c-8402-ce202f15291f")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "R9")
 					(unit 1)
@@ -7733,7 +7733,7 @@
 			(uuid "922ebafe-36e5-44de-a679-d91b76f6d0d7")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR04")
 					(unit 1)
@@ -7815,7 +7815,7 @@
 			(uuid "bff88801-031a-4452-9c46-3b412a136d6b")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "C5")
 					(unit 1)
@@ -7897,7 +7897,7 @@
 			(uuid "6089a900-46aa-434a-abf5-52b9f63e9837")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "R12")
 					(unit 1)
@@ -7990,7 +7990,7 @@
 			(uuid "2101fe77-8408-442f-8356-8c8e4db5818d")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "D4")
 					(unit 1)
@@ -8069,7 +8069,7 @@
 			(uuid "cfa92b05-748c-42ec-ad68-61fab6733669")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#FLG02")
 					(unit 1)
@@ -8146,7 +8146,7 @@
 			(uuid "44fe1f25-b9ad-4e90-9c2a-bd2fc8d3236b")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR02")
 					(unit 1)
@@ -8228,7 +8228,7 @@
 			(uuid "3de7107a-5d9c-42e6-b845-08a509b3ef61")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "R7")
 					(unit 1)
@@ -8395,7 +8395,7 @@
 			(uuid "050c9197-3ea7-4295-8748-93c41ae53b42")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "D2")
 					(unit 1)
@@ -8473,7 +8473,7 @@
 			(uuid "a3884097-c698-4608-88d9-1e54ee0b5a37")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR09")
 					(unit 1)
@@ -8555,7 +8555,7 @@
 			(uuid "594d01f9-d2a1-4505-a9f2-13197a6f8150")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "R13")
 					(unit 1)
@@ -8633,7 +8633,7 @@
 			(uuid "ddadf1d3-5375-40ac-bee0-360153c83cc3")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR024")
 					(unit 1)
@@ -8714,7 +8714,7 @@
 			(uuid "2b508657-4a0f-474f-ab28-ae4c324badbc")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "R6")
 					(unit 1)
@@ -8792,7 +8792,7 @@
 			(uuid "f1c7201b-9606-4b52-a955-d416a1d70868")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR015")
 					(unit 1)
@@ -8870,7 +8870,7 @@
 			(uuid "011d78d3-6027-47f0-98ac-9abbb45d3d14")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR013")
 					(unit 1)
@@ -8949,7 +8949,7 @@
 			(uuid "c454f481-bf88-41bc-a833-cccc35f54ea8")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR05")
 					(unit 1)
@@ -9031,7 +9031,7 @@
 			(uuid "3e522e8f-4149-4717-8d10-96dc49c9765d")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "R5")
 					(unit 1)
@@ -9109,7 +9109,7 @@
 			(uuid "0bd62f84-8567-4742-b6f7-f46bc77c770c")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#FLG07")
 					(unit 1)
@@ -9202,7 +9202,7 @@
 			(uuid "36ff48f4-cf2c-4e9a-aafa-0ae8de8ccf2a")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "D3")
 					(unit 1)
@@ -9335,7 +9335,7 @@
 			(uuid "10658eee-5c85-4fa8-b9a1-0b1377fbb830")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "J2")
 					(unit 1)
@@ -9420,7 +9420,7 @@
 			(uuid "adb1a5c3-1b19-40fc-9b02-a64f2dd015ef")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "J3")
 					(unit 1)
@@ -9502,7 +9502,7 @@
 			(uuid "e00a376a-c141-468e-ac2e-6bd7cf755303")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "R11")
 					(unit 1)
@@ -9582,7 +9582,7 @@
 			(uuid "f980216c-5302-45c2-bb03-af6c177e4cd0")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "L1")
 					(unit 1)
@@ -9674,7 +9674,7 @@
 			(uuid "528356e7-6cb3-4761-bb8b-9b37da781cb7")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "U2")
 					(unit 1)
@@ -9756,7 +9756,7 @@
 			(uuid "2344491e-b8b9-40b0-89ad-0e5c910abf39")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "C7")
 					(unit 1)
@@ -9834,7 +9834,7 @@
 			(uuid "4e718de2-4128-4e69-8cf4-c6a3d820aa3f")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR06")
 					(unit 1)
@@ -9916,7 +9916,7 @@
 			(uuid "0db6800f-f983-40f0-9bbd-98c139ac82e8")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "R10")
 					(unit 1)
@@ -9995,7 +9995,7 @@
 			(uuid "9b92023f-0507-4da1-bb87-f1533df65c51")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR010")
 					(unit 1)
@@ -10073,7 +10073,7 @@
 			(uuid "31d6fd42-72ae-4d0c-b103-95a59a5c4827")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR014")
 					(unit 1)
@@ -10151,7 +10151,7 @@
 			(uuid "d6e57a35-2583-4854-9c4a-4615147544af")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR011")
 					(unit 1)
@@ -10230,7 +10230,7 @@
 			(uuid "4edccf07-ad05-47d4-bf26-fe4fdb6aae9c")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR01")
 					(unit 1)
@@ -10312,7 +10312,7 @@
 			(uuid "d1aa269c-18c9-4ecc-8e30-8dad112b2531")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "C6")
 					(unit 1)
@@ -10390,7 +10390,7 @@
 			(uuid "54db65e3-ba3f-4df1-8f60-ec1443bcea8f")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR028")
 					(unit 1)
@@ -10469,7 +10469,7 @@
 			(uuid "d6f7f350-a94b-42cb-866f-e5b2920519a7")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR027")
 					(unit 1)
@@ -10551,7 +10551,7 @@
 			(uuid "8c4ed5c2-2acc-4a26-804e-d128b993d48c")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "C2")
 					(unit 1)
@@ -10629,7 +10629,7 @@
 			(uuid "aeb40149-e2b0-451f-859b-8d39ec5ea144")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR018")
 					(unit 1)
@@ -10708,7 +10708,7 @@
 			(uuid "4dc16ead-1a75-4472-b718-ba99d128ccc8")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR023")
 					(unit 1)
@@ -10785,7 +10785,7 @@
 			(uuid "e1d9edcb-368b-41da-b3d9-a873f323420c")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR03")
 					(unit 1)
@@ -10864,7 +10864,7 @@
 			(uuid "58c94e8a-97c4-40ff-9833-33951ef61196")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "R2")
 					(unit 1)
@@ -10942,7 +10942,7 @@
 			(uuid "3c5a0b8f-f690-46c9-9413-701be28b1133")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR012")
 					(unit 1)
@@ -11022,7 +11022,7 @@
 			(uuid "19191c59-8fe2-43e7-abae-6d8a685632df")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "C1")
 					(unit 1)
@@ -11100,7 +11100,7 @@
 			(uuid "6080b4bf-fbea-4ba6-8c68-056b41bc287c")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#FLG05")
 					(unit 1)
@@ -11178,7 +11178,7 @@
 			(uuid "1dc5cf7e-885d-4485-a088-f953610d36f6")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR022")
 					(unit 1)
@@ -11281,7 +11281,7 @@
 			(uuid "b460556f-f4ed-463e-9494-098eb6cba65e")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "U1")
 					(unit 1)
@@ -11360,7 +11360,7 @@
 			(uuid "0a9859e8-52ee-46b0-8ba1-c972f38ef523")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR017")
 					(unit 1)
@@ -11442,7 +11442,7 @@
 			(uuid "596b25cf-abef-464a-8c84-9339fca6f5ab")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "R8")
 					(unit 1)
@@ -11520,7 +11520,7 @@
 			(uuid "0969fb09-3eb5-440f-8241-26c9e757cffa")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR029")
 					(unit 1)
@@ -11600,7 +11600,7 @@
 			(uuid "89cf88ad-1293-4077-821d-8553fd28ff61")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "R1")
 					(unit 1)
@@ -11743,7 +11743,7 @@
 			(uuid "015e7786-ecb0-49be-a91f-4467b853bc12")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "U4")
 					(unit 1)
@@ -11821,7 +11821,7 @@
 			(uuid "4cd14f4a-6344-4074-8c4d-bf4e6ddd47e4")
 		)
 		(instances
-			(project "LiPo_Battery_AIO"
+			(project "lipo-bms-buck-regulator"
 				(path "/f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
 					(reference "#PWR020")
 					(unit 1)

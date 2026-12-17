@@ -93,7 +93,7 @@
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
-			(usegerberextensions no)
+			(usegerberextensions yes)
 			(usegerberattributes yes)
 			(usegerberadvancedattributes yes)
 			(creategerberjobfile yes)
@@ -118,12 +118,12 @@
 			(hidednponfab no)
 			(sketchdnponfab yes)
 			(crossoutdnponfab yes)
-			(subtractmaskfromsilk no)
+			(subtractmaskfromsilk yes)
 			(outputformat 1)
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "exports/v1/")
 		)
 	)
 	(footprint "1N5819HW-7-F:SOD3715X145N"
@@ -268,7 +268,7 @@
 		)
 		(path "/639849d8-403a-4338-9dd6-53c6c2ca49fa")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -484,7 +484,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/34248303-2962-48f7-8537-b05e8c5c5193")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -621,7 +621,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/944d1369-f8f1-4133-a623-8319945f9c24")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -855,7 +855,7 @@
 		(property ki_fp_filters "D*SMF*")
 		(path "/1aa33abf-f471-41e4-9d1a-f23309ebe2dc")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1121,7 +1121,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/203d97c4-c251-413c-bca9-4c8f579760b7")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1268,7 +1268,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/cb94716c-8417-4b36-a5d0-8b039036b173")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1415,7 +1415,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/a720ec5b-98c9-48f5-b95f-45c826f37b7c")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1551,7 +1551,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/65b8bc43-7f4a-4cc3-967b-6960ba5c1e53")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1687,7 +1687,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/fdb8d0e1-b2fb-4364-b05c-8f68a404d0fd")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1873,7 +1873,7 @@
 		)
 		(path "/905dba56-f76c-4445-ab01-8839e367cfcf")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2115,7 +2115,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0d75b8f4-6cab-4955-aa2e-6d8f06bfa8a3")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2251,7 +2251,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/43cbaa03-a8c9-481c-9e0d-4e5dc062794c")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2475,7 +2475,7 @@
 		)
 		(path "/2e9a98d2-de9b-4e06-910c-d42a9e3ed327")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -2720,7 +2720,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/8bb80090-de6d-4777-b058-8b277b2d4e8a")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2907,7 +2907,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/a2bee0d5-fbf0-4065-9775-fffe207de33a")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3247,7 +3247,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e32f8676-cdca-4344-b12b-13a35ca78a07")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3394,7 +3394,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/12ad4ba6-af4b-44bd-8eea-ccfc81a6cd53")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3530,7 +3530,7 @@
 		(property ki_fp_filters "*SO*3.9x4.*P1.27mm*EP2.4*x3.3*mm*")
 		(path "/ee833f09-9369-4499-b9c8-49f1c6a86844")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4012,7 +4012,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/59f816dd-531b-49f8-9461-2d1232f43910")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4237,7 +4237,7 @@
 		)
 		(path "/17707cc3-a427-4484-8140-05f6e8f33f22")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4930,7 +4930,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/8118f519-80c2-416a-ae29-e073067011b7")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5077,7 +5077,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/e9721c9d-8b91-47a1-bc21-5e07bb039c43")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5213,7 +5213,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b82e98f7-a5a9-4cd1-9d95-476dae5e3bc9")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5349,7 +5349,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/9ea97a52-882b-4c2f-8f45-84540809647c")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5485,7 +5485,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f4a566f5-e00a-4176-83fa-feb678a66d47")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5621,7 +5621,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/6e505e25-a4ad-4e16-9f58-8d3ff4f021ed")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5806,7 +5806,7 @@
 		)
 		(path "/fe40f922-072e-410f-bc3b-a70399c78da5")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6151,7 +6151,7 @@
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/a11b8cee-f537-4b48-a991-58194c52f676")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6345,7 +6345,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/08cce4d3-d028-40a0-98b8-67ca33c12c98")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6705,7 +6705,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/cff5b470-016d-4033-abfe-676b144d2973")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6841,7 +6841,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/1b5908e2-54db-4940-9def-d79967b6ca1b")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6990,7 +6990,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/4511855e-cd0f-48af-aa6e-9e3d9ee57784")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7177,7 +7177,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/3eb03f6b-10c6-48ba-a8db-206aa121a9fb")
 		(sheetname "/")
-		(sheetfile "LiPo_Battery_AIO.kicad_sch")
+		(sheetfile "lipo-bms-buck-regulator.kicad_sch")
 		(units
 			(unit
 				(name "A")

@@ -520,7 +520,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "LiPo_Battery_AIO.kicad_pro",
+    "filename": "lipo-bms-buck-regulator.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -592,7 +592,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "exports/v1/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -724,8 +724,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "LiPo_Battery_AIO.kicad_sch",
-        "name": "LiPo_Battery_AIO",
+        "filename": "lipo-bms-buck-regulator.kicad_sch",
+        "name": "lipo-bms-buck-regulator",
         "uuid": "f1de2f8f-604d-4de9-9b03-d2cb2221b37b"
       }
     ],
@@ -735,7 +735,7 @@
   "sheets": [
     [
       "f1de2f8f-604d-4de9-9b03-d2cb2221b37b",
-      "LiPo_Battery_AIO"
+      "lipo-bms-buck-regulator"
     ]
   ],
   "text_variables": {},
